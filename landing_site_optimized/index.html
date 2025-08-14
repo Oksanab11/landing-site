@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Топ з органзи + шовкова спідниця</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      text-align: center;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .main-image {
+      width: 100%;
+      max-height: 500px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .color-options {
+      margin: 20px 0;
+    }
+    .color-btn {
+      width: 40px;
+      height: 40px;
+      border: 2px solid #ccc;
+      border-radius: 50%;
+      display: inline-block;
+      margin: 5px;
+      cursor: pointer;
+    }
+    .price {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #888;
+      margin-right: 10px;
+    }
+    .new-price {
+      color: #e63946;
+      font-weight: bold;
+    }
+    .order-btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #e63946;
+      color: white;
+      font-size: 16px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    .order-btn:hover {
+      background-color: #c72d39;
+    }
+    .gallery {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Топ з органзи + шовкова спідниця</h1>
+  
+  <img id="mainImage" src="pink.jpg" alt="Товар" class="main-image">
+  
+  <div class="color-options">
+    <div class="color-btn" style="background-color: pink;" onclick="changeImage('pink.jpg')"></div>
+    <div class="color-btn" style="background-color: red;" onclick="changeImage('red.jpg')"></div>
+    <div class="color-btn" style="background-color: white; border: 2px solid #ccc;" onclick="changeImage('white.jpg')"></div>
+    <div class="color-btn" style="background-color: black;" onclick="changeImage('black.jpg')"></div>
+    <div class="color-btn" style="background-color: lightblue;" onclick="changeImage('blue.jpg')"></div>
+  </div>
+  
+  <div class="price">
+    <span class="old-price">1750 грн</span>
+    <span class="new-price">1575 грн</span>
+  </div>
+  
+  <a href="https://t.me/oksana_b1" class="order-btn">Замовити в Telegram</a>
+  
+  <div class="gallery">
+    <img src="pink.jpg" alt="Фото 1">
+    <img src="red.jpg" alt="Фото 2">
+    <img src="white.jpg" alt="Фото 3">
+    <img src="black.jpg" alt="Фото 4">
+    <img src="blue.jpg" alt="Фото 5">
+  </div>
+</div>
+
+<script>
+  function changeImage(imgName) {
+    document.getElementById('mainImage').src = imgName;
+  }
+</script>
+
+</body>
+</html>
